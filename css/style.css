@@ -74,7 +74,7 @@ html {
 }
 
 ::-webkit-scrollbar-thumb {
-  background: gray;
+  background: red;
   border-radius: 10px;
 }
 
